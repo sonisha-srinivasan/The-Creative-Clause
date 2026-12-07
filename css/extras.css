@@ -1,0 +1,57 @@
+/* =====================================================
+   extras.css: styles for the new interactive features
+   Uses the same colour names as style.css (--v50 ... --v700)
+   ===================================================== */
+
+/* ---------- phone menu ---------- */
+.menu-toggle, .theme-toggle { font: 600 0.9rem var(--font-body); color: var(--v600); background: var(--white); border: 1.5px solid var(--v300); border-radius: 999px; padding: 0.35rem 0.9rem; cursor: pointer; }
+.menu-toggle { display: none; }
+@media (max-width: 699px) {
+  .has-js .menu-toggle { display: inline-block; }
+  .has-js .site-header nav { display: none; width: 100%; order: 3; }
+  .has-js .site-header nav.open { display: block; }
+  .has-js .site-header nav ul { flex-direction: column; padding-block: 0.4rem; }
+  .theme-toggle { order: 2; }
+}
+
+/* ---------- dark mode (same violet idea at night) ---------- */
+html.dark {
+  --v50: #15102b; --v100: #1d1739; --v150: #262049; --v200: #3b3271; --v300: #51479a;
+  --v400: #8379cc; --v500: #b0a7f2; --v600: #d9d4ff; --v700: #efedff; --white: #211a3f;
+  color-scheme: dark;
+}
+html.dark .site-header { background: rgba(21, 16, 43, 0.9); }
+html.dark .about-box { background: rgba(33, 26, 63, 0.9); }
+html.dark .hero-paint { opacity: 0.3; }
+html.dark .callout .button { color: var(--v50); background: var(--v700); }
+
+/* ---------- shared white card ---------- */
+.res-card { background: var(--white); border: 1.5px solid var(--v200); border-radius: 24px; padding: clamp(1.2rem, 3vw, 2rem); box-shadow: 0 12px 30px rgba(73, 56, 131, 0.08); min-width: 0; }
+.res-card h3 { font-size: 1.7rem; }
+
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto; } }
+
+/* ---------- second photo on hover, photo row when open ---------- */
+.ws-cover-wrap { position: relative; display: block; overflow: hidden; }
+.ws-cover-alt { position: absolute; inset: 0; height: 100%; opacity: 0; transition: opacity 0.6s ease; }
+@media (hover: hover) { .ws-card:not([open]) summary:hover .ws-cover-alt { opacity: 1; } }
+.ws-photo-count { position: absolute; left: 0.8rem; bottom: 0.8rem; display: inline-flex; align-items: center; padding: 0.2rem 0.75rem; border-radius: 999px; background: rgba(255, 255, 255, 0.9); color: #2a1e51; font-size: 0.85rem; font-weight: 600; }
+@media (min-width: 800px) { .ws-card[open] .ws-cover-wrap { height: 100%; } }
+.ws-gallery-wrap { position: relative; }
+.ws-gallery { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 0.5rem; border-radius: 16px; }
+.ws-gallery figure { flex: 0 0 min(78%, 320px); margin: 0; scroll-snap-align: start; min-width: 0; }
+.ws-gallery img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 16px; border: 4px solid var(--white); box-shadow: 0 0 0 1.5px var(--v200); }
+.ws-gallery figcaption { font-size: 0.9rem; color: var(--v500); margin-top: 0.4rem; }
+.ws-gallery-nav { display: flex; gap: 0.5rem; margin-top: 0.4rem; }
+.ws-gallery-nav .button { cursor: pointer; padding: 0.35rem 1rem; font-size: 1.1rem; }
+
+/* ---------- speech bubbles in the community box ---------- */
+.community-what li { position: relative; border-radius: 18px 18px 18px 4px; background: rgba(255, 255, 255, 0.16); }
+.community-what li::after { content: ""; position: absolute; left: 10px; bottom: -9px; border: 5px solid transparent; border-top-color: rgba(255, 255, 255, 0.5); border-left-color: rgba(255, 255, 255, 0.5); }
+@media (prefers-reduced-motion: no-preference) {
+  .quiet .community-what li { opacity: 0; transform: translateY(10px) scale(0.6); transform-origin: 0 100%; }
+  .talk .community-what li { animation: bubble 0.5s cubic-bezier(.2, 1.5, .4, 1) forwards; }
+  .talk .community-what li:nth-child(2) { animation-delay: 0.35s; }
+  .talk .community-what li:nth-child(3) { animation-delay: 0.7s; }
+}
+@keyframes bubble { to { opacity: 1; transform: none; } }

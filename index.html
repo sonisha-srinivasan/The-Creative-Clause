@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Creative Clause</title>
+<link rel="icon" href="images/logo/cc-logo.png" type="image/png">
+<link rel="apple-touch-icon" href="images/logo/cc-logo.png">
+<meta name="description" content="The Creative Clause: conversations at the intersection of law, culture, arts, media and dance. Workshops and a community for artists, Bangalore.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mali:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/extras.css">
+<script>if ("IntersectionObserver" in window) document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="site-name" href="#top">
+      <!-- LOGO: swap images/logo/cc-logo.png for the final logo when it is ready -->
+      <img class="logo-img" src="images/logo/cc-logo.png" alt="" width="44" height="44">
+      The Creative Clause
+    </a>
+    <!-- Menu button for phones (JS shows and hides the menu) -->
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu">Menu</button>
+    <nav aria-label="Main menu" id="main-menu">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#workshops">Workshops</a></li>
+        <li><a href="#community">Community</a></li>
+        <li><a href="https://www.instagram.com/the_creative_clause/" target="_blank" rel="noopener">Instagram <span aria-hidden="true">↗</span><span class="visually-hidden">(opens in a new tab)</span></a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <!-- Light / dark switch -->
+    <button class="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ================= OPENING SCREEN =================
+     centred: the logo, the name, one line, two buttons
+     around it: the words culture, law, arts, dance, media and music, floating gently on both sides -->
+<section id="top" class="cc-hero">
+  <!-- PAINTED BACKGROUND: loose watercolour washes and a few paint flecks, in the site's violets -->
+  <svg class="hero-paint" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <filter id="wash" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="4" seed="11"/><feDisplacementMap in="SourceGraphic" scale="70"/><feGaussianBlur stdDeviation="7"/></filter>
+      <filter id="wash2" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="50"/><feGaussianBlur stdDeviation="6"/></filter>
+    </defs>
+    <ellipse cx="170" cy="170" rx="210" ry="150" fill="#d6d3f7" opacity="0.55" filter="url(#wash)"/>
+    <ellipse cx="1040" cy="200" rx="220" ry="160" fill="#d6d3f7" opacity="0.55" filter="url(#wash)"/>
+    <ellipse cx="90" cy="420" rx="120" ry="90" fill="#bcb6eb" opacity="0.3" filter="url(#wash2)"/>
+    <ellipse cx="1120" cy="440" rx="130" ry="90" fill="#978ed2" opacity="0.16" filter="url(#wash2)"/>
+    <ellipse cx="600" cy="500" rx="320" ry="80" fill="#e4e1fb" opacity="0.8" filter="url(#wash2)"/>
+    <ellipse cx="960" cy="60" rx="100" ry="70" fill="#bcb6eb" opacity="0.3" filter="url(#wash2)"/>
+    <g fill="#6959ae" opacity="0.35"><circle cx="300" cy="80" r="3"/><circle cx="316" cy="70" r="1.6"/><circle cx="900" cy="330" r="2.4"/><circle cx="888" cy="342" r="1.4"/><circle cx="240" cy="470" r="2"/><circle cx="1150" cy="120" r="2"/></g>
+  </svg>
+  <div class="wrap cc-hero-grid">
+    <div class="cc-hero-text">
+      <img class="hero-logo" src="images/logo/cc-logo.png" alt="The Creative Clause logo" width="120" height="120">
+      <h1 class="cc-title"><span class="small-the">The</span> <span class="swash">Creative</span> Clause</h1>
+      <p class="cc-tagline">Conversations at the intersection of law, culture, arts, media and dance.</p>
+      <div class="buttons">
+        <a class="button" href="#workshops">See workshops</a>
+        <a class="button soft" href="https://chat.whatsapp.com/ItqsjZlFErO9KshktK00V4" target="_blank" rel="noopener">Join the community ↗</a>
+      </div>
+    </div>
+
+    <!-- FLOATING WORDS: each word drifts slowly on its own; change the words here -->
+    <div class="float-words" aria-hidden="true">
+      <span class="fw w1">Culture</span>
+      <span class="fw w2">Law</span>
+      <span class="fw w3">Arts</span>
+      <span class="fw w4">Dance</span>
+      <span class="fw w5">Media</span>
+      <span class="fw w6">Music</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT =================
+     one box: a short welcome on the left, what we do on the right -->
+<section id="about" class="section" aria-labelledby="about-title">
+  <div class="wrap">
+    <div class="about-box">
+      <div class="about-text">
+        <h2 id="about-title">Art, law and everything in between</h2>
+        <p class="lead">Welcome to The Creative Clause, a space for conversations and perspectives around law, culture, arts, media and dance.</p>
+        <p>Artists sign contracts, collaborate and share their work, often without clarity on their rights or on how to earn more from their craft. We make the law simpler, so artists can understand their rights and make more of what they already have.</p>
+        <p>We also see research on the creative economy as an important part of this conversation. At the heart of it all: how art, law, music, dance and culture can strengthen each other.</p>
+      </div>
+      <ul class="about-do">
+        <li><a href="#workshops"><strong>Workshops</strong><span>For different audiences, on topics across these intersections</span></a></li>
+        <li><a href="https://chat.whatsapp.com/ItqsjZlFErO9KshktK00V4" target="_blank" rel="noopener"><strong>Community <span aria-hidden="true">↗</span></strong><span>A WhatsApp group to meet and network</span></a></li>
+        <li><a href="https://www.instagram.com/the_creative_clause/" target="_blank" rel="noopener"><strong>Instagram <span aria-hidden="true">↗</span></strong><span>Explainers and content</span></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WORKSHOPS =================
+     1. Upcoming: add a card here when the next one is announced
+     2. Past: one card per workshop; click the card to open what it was about, who came and what people took away.
+        To add a past workshop, copy one <details class="ws-card"> ... </details> block and change the words and photo. -->
+<section id="workshops" class="section" aria-labelledby="workshops-title">
+  <div class="wrap">
+    <h2 id="workshops-title">Workshops</h2>
+    <h3 class="ws-head">Upcoming</h3>
+    <div id="ws-upcoming"></div>
+
+    <h3 class="ws-head">Past</h3>
+    <div class="ws-past" id="ws-past"></div>
+  </div>
+</section>
+
+<!-- ================= COMMUNITY =================
+     one violet box: who it is for, what happens there, and the WhatsApp link -->
+<section id="community" class="section" aria-labelledby="community-title">
+  <div class="wrap">
+    <div class="callout community-box">
+      <h2 id="community-title">Join the community</h2>
+      <p class="lead">A community of lawyers, artists and people from many disciplines, learning from each other without boundaries. A small conversation today could become a collaboration tomorrow.</p>
+      <!-- These three pop up as speech bubbles (js/main.js) -->
+      <ul class="community-what">
+        <li>Discussions</li>
+        <li>Opportunities</li>
+        <li>Resources</li>
+      </ul>
+      <a class="button" href="https://chat.whatsapp.com/ItqsjZlFErO9KshktK00V4" target="_blank" rel="noopener">Join on WhatsApp ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT =================
+     a postcard: a line on the left, email and Instagram on the right -->
+<section id="contact" class="section cc-contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <div class="postcard" data-reveal>
+      <svg class="plane" viewBox="0 0 220 90" aria-hidden="true"><path class="trail" d="M6 80C50 78 70 40 110 46s50 20 80-12"/><path class="plane-shape" d="M186 14l26 6-20 16-2-9-9-3z"/></svg>
+      <div class="pc-note">
+        <h2 id="contact-title">Want to collaborate with us?</h2>
+        <p>Email or DM.</p>
+      </div>
+      <div class="pc-address">
+        <ul class="contact-lines">
+          <li><a href="mailto:sonisha.srinivasan@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z"/><path d="m3 7 9 6 9-6"/></svg>
+            <span class="c-label">Email</span><span class="c-value">sonisha.srinivasan@gmail.com</span>
+          </a></li>
+          <li><a href="https://www.instagram.com/the_creative_clause/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6"/></svg>
+            <span class="c-label">Instagram <span aria-hidden="true">↗</span></span><span class="c-value">@the_creative_clause</span>
+          </a></li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>The Creative Clause, founded by Sonisha Srinivasan</p>
+    <p>General information, not legal advice.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  const reveals = document.querySelectorAll("[data-reveal]");
+  function revealInView() {
+    reveals.forEach(el => {
+      if (!el.classList.contains("in") && el.getBoundingClientRect().top < window.innerHeight * 0.85) { el.classList.add("in"); }
+    });
+  }
+  window.addEventListener("scroll", revealInView, { passive: true });
+  revealInView();
+</script>
+</body>
+</html>
